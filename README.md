@@ -10,7 +10,7 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/kesepain-KE?label=Follow&style=flat-square&logo=github)](https://github.com/kesepain-KE)
 [![Profile views](https://komarev.com/ghpvc/?username=kesepain-KE&style=flat-square&color=256D84)](https://github.com/kesepain-KE)
-[![kemo-agent](https://img.shields.io/badge/kemo--agent-2.0.0-168AAD?style=flat-square)](https://github.com/kesepain-KE/kemo-agent)
+[![kemo-agent](https://img.shields.io/badge/kemo--agent-2.1.0-168AAD?style=flat-square)](https://github.com/kesepain-KE/kemo-agent)
 [![Kemo Protocol](https://img.shields.io/badge/Kemo%20Protocol-2.0-2A7F9E?style=flat-square)](https://github.com/kesepain-KE/kemo-adapter-api)
 [![kemo-graph](https://img.shields.io/badge/kemo--graph-2.0.0-2F7E8D?style=flat-square)](https://github.com/kesepain-KE/kemo-graph)
 [![kemo-agent-app](https://img.shields.io/badge/kemo--agent--app-1.1.8-4A8C82?style=flat-square)](https://github.com/kesepain-KE/kemo-agent-app)
@@ -48,7 +48,7 @@ flowchart TB
 - **Kemo Provider Gateway**：多厂商模型、多模态与计量。
 - **kemo-agent**：记忆、任务、子代理、工具、感知、扩展与多入口交互。
 - **kemo-graph 知识图谱**：为智能体提供结构化知识检索，强化 RAG 与长期记忆。
-- **kemo-agent-app**：Android 生态客户端，通过 kemo_app 桥接服务把对话、任务与文件装进口袋。
+- **kemo-agent-app**：Android 生态客户端，通过 kemo_bridge 互联桥接服务把对话、任务与文件装进口袋。
 - **硬件能力**：通过独立技能包和协议连接 Raspberry Pi、STM32 与 ESP32。
 - **具身智能**：机械臂采集真机数据，训练视觉-语言-动作策略，把决策链路从屏幕延伸到物理执行。
 
@@ -68,8 +68,8 @@ flowchart TB
 
 | 项目 | 定位 | 当前进展 |
 |:--|:--|:--|
-| [**kemo-agent**](https://github.com/kesepain-KE/kemo-agent) | 面向个人智能基础设施的本地多用户 Agent Runtime | `2.0.0`：历史统一为 CardStream，配置与模块清单转为 YAML，感知与拓展支持热加载，知识库改按真实路径组织；插件新增本地权限分类与用户级过滤，检索参数与图谱读写入口同步调整；四渠道部署与跨平台入口保持，并以 Apache-2.0 开放源码。 |
-| [**kemo-adapter-api**](https://github.com/kesepain-KE/kemo-adapter-api) | Kemo Provider Gateway，多厂商模型协议网关 | `2.0.0`：统一提供商管理、模型路由、凭据与智能体操控；模型发现、流式响应、工具调用、能力声明、多模态 Asset、Embedding、Rerank 与 Token 计量齐备，承载 Kemo Protocol 2.0。 |
+| [**kemo-agent**](https://github.com/kesepain-KE/kemo-agent) | 面向个人智能基础设施的本地多用户 Agent Runtime | `2.1.0`：子智能体托管模型循环无总时限、可续跑可指导；shell 运行中移交与进程树级联停止；Ctrl+Enter 打断引导与网页断线运行恢复；kemo_app 更名 kemo_bridge 并扩展为智能体互联；文件空间搜索随包 fd 组件。CardStream、YAML 配置与热加载基线沿用 2.0.0，四渠道部署字节一致，Apache-2.0 开放源码。 |
+| [**kemo-adapter-api**](https://github.com/kesepain-KE/kemo-adapter-api) | Kemo Provider Gateway，多厂商模型协议网关 | `2.1.0`（首个正式 Release）：统一 gateway.yaml 配置与 catalog/access 子包，六十余家提供商预置模板、高级插件与 Kemo 上游互联；多密钥按真实故障冷却，能力探测核对推理档位与工具选择；模型发现、流式响应、工具调用、多模态 Asset 与 Token 计量齐备，承载 Kemo Protocol 2.0。 |
 | [**kemo-graph**](https://github.com/kesepain-KE/kemo-graph) | kemo 生态知识图谱与文档检索服务 | `2.0.0`：把教学资料、文档与笔记构建为图谱 + RAG，为智能体提供结构化检索；后端按领域拆分为独立门面，协议默认升级到 2.0，支持图谱节点与关系直接创建、原始文件与图谱产物并列浏览。 |
 | [**kemo-agent-app**](https://github.com/kesepain-KE/kemo-agent-app) | kemo-agent 的 Android 生态客户端 | `1.1.8`：连接 kemo-agent 与 Kemo 网关，在手机上继续对话、任务、文件、拓展感知与智能体配置，支持多账号离线切换。 |
 | [**kemo-agent-doc**](https://github.com/kesepain-KE/kemo-agent-doc) | kemo-agent 的 VitePress 文档站 | 安装、配置、使用与扩展开发文档；已部署为 [在线文档](https://kesepain-ke.github.io/kemo-agent-doc/)。 |
