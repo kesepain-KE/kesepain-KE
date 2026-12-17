@@ -10,10 +10,10 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/kesepain-KE?label=Follow&style=flat-square&logo=github)](https://github.com/kesepain-KE)
 [![Profile views](https://komarev.com/ghpvc/?username=kesepain-KE&style=flat-square&color=256D84)](https://github.com/kesepain-KE)
-[![kemo-agent](https://img.shields.io/badge/kemo--agent-2.1.0-168AAD?style=flat-square)](https://github.com/kesepain-KE/kemo-agent)
+[![kemo-agent](https://img.shields.io/badge/kemo--agent-2.3.2-168AAD?style=flat-square)](https://github.com/kesepain-KE/kemo-agent)
 [![Kemo Protocol](https://img.shields.io/badge/Kemo%20Protocol-2.0-2A7F9E?style=flat-square)](https://github.com/kesepain-KE/kemo-adapter-api)
 [![kemo-graph](https://img.shields.io/badge/kemo--graph-2.0.0-2F7E8D?style=flat-square)](https://github.com/kesepain-KE/kemo-graph)
-[![kemo-agent-app](https://img.shields.io/badge/kemo--agent--app-1.1.8-4A8C82?style=flat-square)](https://github.com/kesepain-KE/kemo-agent-app)
+[![kemo-agent-app](https://img.shields.io/badge/kemo--agent--app-2.0.0-4A8C82?style=flat-square)](https://github.com/kesepain-KE/kemo-agent-app)
 
 </div>
 
@@ -60,6 +60,7 @@ flowchart TB
 - **数据质量优先**：抓取失败大多不是模型不够大，而是采集覆盖不足。我在做物体初始位置的空间覆盖与颜色均衡分析，用「先看数据缺口、再决定采哪一轮」的方式减少无效训练。
 - **能力标准化**：把硬件与系统能力封装成 Agent 可直接调用的技能包与拓展（树莓派 GPIO、串口协议、远程维护、桌面操控），让「智能体连上真实设备」变成装配问题，而不是每个项目重写一遍。
 - **长期记忆与知识**：继续打磨记忆生命周期、上下文压缩和知识分类检索，把「能记住」推进到「记得准、需要时拿得出来」。
+- **Agent 工作流与规则治理**：完善 Kemo Flow 的检查点恢复、安全重放与崩溃接续；围绕 Codex 6.3 Astra 调研技能、AGENTS.md、上下文与持续执行的最佳实践。
 - **文档与可复现**：把踩过的每一类坑（帧率被可视化拖垮、执行粒度与迟滞死锁、版本迁移差异）沉淀成可复现的笔记和命令，而不是只留在一次对话里。
 
 ---
@@ -68,11 +69,12 @@ flowchart TB
 
 | 项目 | 定位 | 当前进展 |
 |:--|:--|:--|
-| [**kemo-agent**](https://github.com/kesepain-KE/kemo-agent) | 面向个人智能基础设施的本地多用户 Agent Runtime | `2.1.0`：子智能体托管模型循环无总时限、可续跑可指导；shell 运行中移交与进程树级联停止；Ctrl+Enter 打断引导与网页断线运行恢复；kemo_app 更名 kemo_bridge 并扩展为智能体互联；文件空间搜索随包 fd 组件。CardStream、YAML 配置与热加载基线沿用 2.0.0，四渠道部署字节一致，Apache-2.0 开放源码。 |
-| [**kemo-adapter-api**](https://github.com/kesepain-KE/kemo-adapter-api) | Kemo Provider Gateway，多厂商模型协议网关 | `2.1.0`（首个正式 Release）：统一 gateway.yaml 配置与 catalog/access 子包，六十余家提供商预置模板、高级插件与 Kemo 上游互联；多密钥按真实故障冷却，能力探测核对推理档位与工具选择；模型发现、流式响应、工具调用、多模态 Asset 与 Token 计量齐备，承载 Kemo Protocol 2.0。 |
+| [**kemo-agent**](https://github.com/kesepain-KE/kemo-agent) | 面向个人智能基础设施的本地多用户 Agent Runtime | `2.3.2`：Todo 无清单直接创建，编辑、重试与重新生成完整继承附件，撤回按 integration ID 精确定位；消息回执事务化，配置、记忆与工具运行时边界进一步收敛；CLI Cron 区分扫描停止与完全退出；上下文、知识与文件预览显示统一。Release ZIP、npm 与 GHCR 渠道均已发布，Apache-2.0 开放源码。 |
+| [**kemo-adapter-api**](https://github.com/kesepain-KE/kemo-adapter-api) | Kemo Provider Gateway，多厂商模型协议网关 | `2.3.1`（当前源码）：收紧工具调用续接与终态处理，按路由回放 reasoning，强化逐事件 SSE 解析；继续承载多厂商模型发现、流式响应、工具调用、多模态 Asset 与 Token 计量，支撑 Kemo Protocol 2.0。 |
 | [**kemo-graph**](https://github.com/kesepain-KE/kemo-graph) | kemo 生态知识图谱与文档检索服务 | `2.0.0`：把教学资料、文档与笔记构建为图谱 + RAG，为智能体提供结构化检索；后端按领域拆分为独立门面，协议默认升级到 2.0，支持图谱节点与关系直接创建、原始文件与图谱产物并列浏览。 |
-| [**kemo-agent-app**](https://github.com/kesepain-KE/kemo-agent-app) | kemo-agent 的 Android 生态客户端 | `1.1.8`：连接 kemo-agent 与 Kemo 网关，在手机上继续对话、任务、文件、拓展感知与智能体配置，支持多账号离线切换。 |
-| [**kemo-agent-doc**](https://github.com/kesepain-KE/kemo-agent-doc) | kemo-agent 的 VitePress 文档站 | 安装、配置、使用与扩展开发文档；已部署为 [在线文档](https://kesepain-ke.github.io/kemo-agent-doc/)。 |
+| [**kemo-agent-app**](https://github.com/kesepain-KE/kemo-agent-app) | kemo-agent 的 Android 生态客户端 | `2.0.0`（最新正式 Release）：连接 kemo-agent 与 Kemo 网关，在手机上继续对话、任务、文件、拓展感知与智能体配置，支持多账号离线切换。 |
+| [**kemo-agent-doc**](https://github.com/kesepain-KE/kemo-agent-doc) | kemo-agent 的 VitePress 文档站 | 已同步 2.3.2 的安装、配置、使用与扩展开发文档；[在线文档](https://kesepain-ke.github.io/kemo-agent-doc/)。 |
+| [**kemo-flow-heavy**](https://github.com/kesepain-KE/kemo-flow-heavy) | Rust 工作流宿主、Studio 工作台与桌面发行版 | `0.1.0`：已正式发布，聚焦可恢复工作流、检查点与桌面运行。 |
 | [**raspberry-pi-skill**](https://github.com/kesepain-KE/raspberry-pi-skill) | 面向通用 AI Agent 的树莓派硬件技能包 | 用 `SKILL.md`、JSON Schema 与稳定 CLI 将 GPIO、PWM、设备语义控制和系统状态交给 Agent。 |
 
 ### 相关项目
@@ -81,6 +83,7 @@ flowchart TB
 |:--|:--|
 | [**votx-agent**](https://github.com/kesepain-KE/votx-agent) | 面向个人部署的 AI Agent 框架（votx 系）：多用户数据隔离、Web UI、CLI、工具调用、任务计划、持久记忆、自我改进、外部消息路由和多模态。 |
 | [**llm-adapter-votx**](https://github.com/kesepain-KE/llm-adapter-votx) | votx-agent 的 API 调用适配项目。 |
+| [**Step 开放平台**](https://platform.stepfun.com/) | 阶跃星辰模型 API、Studio 与 Step Plan 订阅入口 | 语言、语音与图像模型统一 API；当前官网主推 Step 5、StepAudio 3 Realtime 和 Step Plan。 |
 
 ---
 
