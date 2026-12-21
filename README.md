@@ -73,7 +73,7 @@ flowchart TB
 | [**kemo-adapter-api**](https://github.com/kesepain-KE/kemo-adapter-api) | Kemo Provider Gateway，多厂商模型协议网关 | `2.3.1`（当前源码）：收紧工具调用续接与终态处理，按路由回放 reasoning，强化逐事件 SSE 解析；继续承载多厂商模型发现、流式响应、工具调用、多模态 Asset 与 Token 计量，支撑 Kemo Protocol 2.0。 |
 | [**kemo-graph**](https://github.com/kesepain-KE/kemo-graph) | kemo 生态知识图谱与文档检索服务 | `2.0.0`：把教学资料、文档与笔记构建为图谱 + RAG，为智能体提供结构化检索；后端按领域拆分为独立门面，协议默认升级到 2.0，支持图谱节点与关系直接创建、原始文件与图谱产物并列浏览。 |
 | [**kemo-agent-app**](https://github.com/kesepain-KE/kemo-agent-app) | kemo-agent 的 Android 生态客户端 | `2.0.0`（最新正式 Release）：连接 kemo-agent 与 Kemo 网关，在手机上继续对话、任务、文件、拓展感知与智能体配置，支持多账号离线切换。 |
-| [**kemo-agent-doc**](https://github.com/kesepain-KE/kemo-agent-doc) | kemo-agent 的 VitePress 文档站 | 已同步 2.3.2 的安装、配置、使用与扩展开发文档；[在线文档](https://kesepain-ke.github.io/kemo-agent-doc/)。 |
+| [**kemo-agent-doc**](https://github.com/kesepain-KE/kemo-agent-doc) | kemo-agent 的 VitePress 文档站 | 已同步 3.0.0 的安装、配置、使用与扩展开发文档；[在线文档](https://kesepain-ke.github.io/kemo-agent-doc/)。 |
 | [**kemo-flow-heavy**](https://github.com/kesepain-KE/kemo-flow-heavy) | Rust 工作流宿主、Studio 工作台与桌面发行版 | `0.1.0`：已正式发布，聚焦可恢复工作流、检查点与桌面运行。 |
 | [**raspberry-pi-skill**](https://github.com/kesepain-KE/raspberry-pi-skill) | 面向通用 AI Agent 的树莓派硬件技能包 | 用 `SKILL.md`、JSON Schema 与稳定 CLI 将 GPIO、PWM、设备语义控制和系统状态交给 Agent。 |
 
