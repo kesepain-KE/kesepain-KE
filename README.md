@@ -10,7 +10,7 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/kesepain-KE?label=Follow&style=flat-square&logo=github)](https://github.com/kesepain-KE)
 [![Profile views](https://komarev.com/ghpvc/?username=kesepain-KE&style=flat-square&color=256D84)](https://github.com/kesepain-KE)
-[![kemo-agent](https://img.shields.io/badge/kemo--agent-2.3.2-168AAD?style=flat-square)](https://github.com/kesepain-KE/kemo-agent)
+[![kemo-agent](https://img.shields.io/badge/kemo--agent-3.0.0-168AAD?style=flat-square)](https://github.com/kesepain-KE/kemo-agent)
 [![Kemo Protocol](https://img.shields.io/badge/Kemo%20Protocol-2.0-2A7F9E?style=flat-square)](https://github.com/kesepain-KE/kemo-adapter-api)
 [![kemo-graph](https://img.shields.io/badge/kemo--graph-2.0.0-2F7E8D?style=flat-square)](https://github.com/kesepain-KE/kemo-graph)
 [![kemo-agent-app](https://img.shields.io/badge/kemo--agent--app-2.0.0-4A8C82?style=flat-square)](https://github.com/kesepain-KE/kemo-agent-app)
