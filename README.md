@@ -69,7 +69,7 @@ flowchart TB
 
 | 项目 | 定位 | 当前进展 |
 |:--|:--|:--|
-| [**kemo-agent**](https://github.com/kesepain-KE/kemo-agent) | 面向个人智能基础设施的本地多用户 Agent Runtime | `2.3.2`：Todo 无清单直接创建，编辑、重试与重新生成完整继承附件，撤回按 integration ID 精确定位；消息回执事务化，配置、记忆与工具运行时边界进一步收敛；CLI Cron 区分扫描停止与完全退出；上下文、知识与文件预览显示统一。Release ZIP、npm 与 GHCR 渠道均已发布，Apache-2.0 开放源码。 |
+| [**kemo-agent**](https://github.com/kesepain-KE/kemo-agent) | 面向个人智能基础设施的本地多用户 Agent Runtime | `3.0.0`：记忆按前线证据与后台整理分离，长期约定只由本人明确建立；热画像按来源版本注入，CardStream 升级 v10。网页工作台、Windows Shell、媒体附件与四渠道发布链同步完善，Release ZIP、npm 与 GHCR 渠道均已发布，Apache-2.0 开放源码。 |
 | [**kemo-adapter-api**](https://github.com/kesepain-KE/kemo-adapter-api) | Kemo Provider Gateway，多厂商模型协议网关 | `2.3.1`（当前源码）：收紧工具调用续接与终态处理，按路由回放 reasoning，强化逐事件 SSE 解析；继续承载多厂商模型发现、流式响应、工具调用、多模态 Asset 与 Token 计量，支撑 Kemo Protocol 2.0。 |
 | [**kemo-graph**](https://github.com/kesepain-KE/kemo-graph) | kemo 生态知识图谱与文档检索服务 | `2.0.0`：把教学资料、文档与笔记构建为图谱 + RAG，为智能体提供结构化检索；后端按领域拆分为独立门面，协议默认升级到 2.0，支持图谱节点与关系直接创建、原始文件与图谱产物并列浏览。 |
 | [**kemo-agent-app**](https://github.com/kesepain-KE/kemo-agent-app) | kemo-agent 的 Android 生态客户端 | `2.0.0`（最新正式 Release）：连接 kemo-agent 与 Kemo 网关，在手机上继续对话、任务、文件、拓展感知与智能体配置，支持多账号离线切换。 |
