@@ -10,10 +10,10 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/kesepain-KE?label=Follow&style=flat-square&logo=github)](https://github.com/kesepain-KE)
 [![Profile views](https://komarev.com/ghpvc/?username=kesepain-KE&style=flat-square&color=256D84)](https://github.com/kesepain-KE)
-[![kemo-agent](https://img.shields.io/badge/kemo--agent-3.0.0-168AAD?style=flat-square)](https://github.com/kesepain-KE/kemo-agent)
+[![kemo-agent](https://img.shields.io/badge/kemo--agent-3.1.0-168AAD?style=flat-square)](https://github.com/kesepain-KE/kemo-agent)
 [![Kemo Protocol](https://img.shields.io/badge/Kemo%20Protocol-2.0-2A7F9E?style=flat-square)](https://github.com/kesepain-KE/kemo-adapter-api)
 [![kemo-graph](https://img.shields.io/badge/kemo--graph-2.0.0-2F7E8D?style=flat-square)](https://github.com/kesepain-KE/kemo-graph)
-[![kemo-agent-app](https://img.shields.io/badge/kemo--agent--app-2.0.0-4A8C82?style=flat-square)](https://github.com/kesepain-KE/kemo-agent-app)
+[![kemo-agent-app](https://img.shields.io/badge/kemo--agent--app-2.2.1-4A8C82?style=flat-square)](https://github.com/kesepain-KE/kemo-agent-app)
 
 </div>
 
@@ -59,7 +59,8 @@ flowchart TB
 - **具身智能与 VLA 策略**：用 SO-ARM101 六轴机械臂配合 LeRobot 采集真机抓取数据，云端训练 ACT 与 SmolVLA 策略，再回到本机做真机推理与推理频率调优。目标不是「能抓一次」，而是让策略真正使用语言与视觉——在有多余物体的桌面上按指令选择目标，而不是只记住位置先验。
 - **数据质量优先**：抓取失败大多不是模型不够大，而是采集覆盖不足。我在做物体初始位置的空间覆盖与颜色均衡分析，用「先看数据缺口、再决定采哪一轮」的方式减少无效训练。
 - **能力标准化**：把硬件与系统能力封装成 Agent 可直接调用的技能包与拓展（树莓派 GPIO、串口协议、远程维护、桌面操控），让「智能体连上真实设备」变成装配问题，而不是每个项目重写一遍。
-- **长期记忆与知识**：继续打磨记忆生命周期、上下文压缩和知识分类检索，把「能记住」推进到「记得准、需要时拿得出来」。
+- **长期记忆与知识**：继续打磨记忆生命周期、上下文压缩和知识分类检索；3.1.0 已把在线整理扩展到四层，并按来源版本管理热画像失效。
+- **可靠任务执行**：完善任务计划租约、会话写入锁与暂停恢复边界，让后台执行、手工补记和主对话互不覆盖。
 - **Agent 工作流与规则治理**：完善 Kemo Flow 的检查点恢复、安全重放与崩溃接续；围绕 Codex 6.3 Astra 调研技能、AGENTS.md、上下文与持续执行的最佳实践。
 - **文档与可复现**：把踩过的每一类坑（帧率被可视化拖垮、执行粒度与迟滞死锁、版本迁移差异）沉淀成可复现的笔记和命令，而不是只留在一次对话里。
 
@@ -69,11 +70,11 @@ flowchart TB
 
 | 项目 | 定位 | 当前进展 |
 |:--|:--|:--|
-| [**kemo-agent**](https://github.com/kesepain-KE/kemo-agent) | 面向个人智能基础设施的本地多用户 Agent Runtime | `3.0.0`：记忆按前线证据与后台整理分离，长期约定只由本人明确建立；热画像按来源版本注入，CardStream 升级 v10。网页工作台、Windows Shell、媒体附件与四渠道发布链同步完善，Release ZIP、npm 与 GHCR 渠道均已发布，Apache-2.0 开放源码。 |
-| [**kemo-adapter-api**](https://github.com/kesepain-KE/kemo-adapter-api) | Kemo Provider Gateway，多厂商模型协议网关 | `2.3.1`（当前源码）：收紧工具调用续接与终态处理，按路由回放 reasoning，强化逐事件 SSE 解析；继续承载多厂商模型发现、流式响应、工具调用、多模态 Asset 与 Token 计量，支撑 Kemo Protocol 2.0。 |
+| [**kemo-agent**](https://github.com/kesepain-KE/kemo-agent) | 面向个人智能基础设施的本地多用户 Agent Runtime | `3.1.0`：记忆在线维护覆盖四层，热画像按来源版本分段失效；新增请求级 Token 用量库，按会话、轮次、工具与子任务记账；任务计划加入持久租约与会话写入锁。CardStream 升级 v11，Bridge 移动接口与 App 归档会话重开同步完善，Release ZIP、npm 与 GHCR 渠道均已发布，Apache-2.0 开放源码。 |
+| [**kemo-adapter-api**](https://github.com/kesepain-KE/kemo-adapter-api) | Kemo Provider Gateway，多厂商模型协议网关 | `2.3.2`（当前源码）：原生 reasoning 回放、严格的 Chat 终态与持续运行遥测；继续承载多厂商模型发现、流式响应、工具调用、多模态 Asset 与 Token 计量，支撑 Kemo Protocol 2.0。 |
 | [**kemo-graph**](https://github.com/kesepain-KE/kemo-graph) | kemo 生态知识图谱与文档检索服务 | `2.0.0`：把教学资料、文档与笔记构建为图谱 + RAG，为智能体提供结构化检索；后端按领域拆分为独立门面，协议默认升级到 2.0，支持图谱节点与关系直接创建、原始文件与图谱产物并列浏览。 |
-| [**kemo-agent-app**](https://github.com/kesepain-KE/kemo-agent-app) | kemo-agent 的 Android 生态客户端 | `2.0.0`（最新正式 Release）：连接 kemo-agent 与 Kemo 网关，在手机上继续对话、任务、文件、拓展感知与智能体配置，支持多账号离线切换。 |
-| [**kemo-agent-doc**](https://github.com/kesepain-KE/kemo-agent-doc) | kemo-agent 的 VitePress 文档站 | 已同步 3.0.0 的安装、配置、使用与扩展开发文档；[在线文档](https://kesepain-ke.github.io/kemo-agent-doc/)。 |
+| [**kemo-agent-app**](https://github.com/kesepain-KE/kemo-agent-app) | kemo-agent 的 Android 生态客户端 | `2.2.1`（最新正式 Release）：旧对话续发、启动加载与聊天交互动效完善；连接 kemo-agent 与 Kemo 网关，在手机上继续对话、任务、文件、拓展感知与智能体配置，支持多账号离线切换。 |
+| [**kemo-agent-doc**](https://github.com/kesepain-KE/kemo-agent-doc) | kemo-agent 的 VitePress 文档站 | 已同步 3.1.0 的安装、配置、使用与扩展开发文档；[在线文档](https://kesepain-ke.github.io/kemo-agent-doc/)。 |
 | [**kemo-flow-heavy**](https://github.com/kesepain-KE/kemo-flow-heavy) | Rust 工作流宿主、Studio 工作台与桌面发行版 | `0.2.1`：已正式发布，聚焦可恢复工作流、检查点、安全重放与桌面运行。 |
 | [**raspberry-pi-skill**](https://github.com/kesepain-KE/raspberry-pi-skill) | 面向通用 AI Agent 的树莓派硬件技能包 | 用 `SKILL.md`、JSON Schema 与稳定 CLI 将 GPIO、PWM、设备语义控制和系统状态交给 Agent。 |
 
